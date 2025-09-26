@@ -1,0 +1,16 @@
+# Conversion to YAML from Properties formar report
+# Warnings:
+# - The yaml file had comments which are lost in the refactoring!
+spring:
+  application:
+    name: 24-Rest-Ex-Handling
+  datasource:
+    url: jdbc:mysql://localhost:3306/sbmsdb
+    username: root
+    password: Mysql12345()_
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+server:
+  port: 8181
